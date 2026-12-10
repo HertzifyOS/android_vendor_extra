@@ -21,3 +21,9 @@ PRODUCT_PACKAGES += \
 # RRO to hide NexusLauncher gesture hint  
 PRODUCT_PACKAGES += \
     PixelLauncherNoGestureHintOverlay
+
+# Fonts
+PRODUCT_PACKAGES += \
+    fonts_customization.xml \
+    GoogleSansFlex-Regular.ttf \
+    FontGoogleSansFlexOverlay
